@@ -1,0 +1,38 @@
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+
+# Recordings
+recordings/*
+!recordings/.gitkeep
+
+# Temporary extracted frames
+temp_frames/
+
+# Logs and temporary artifacts
+*.log
+*.lock
+*.mp4
+*.part
+
+# OS files
+.DS_Store
